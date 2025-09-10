@@ -15,7 +15,7 @@ class GUI:
     """
     def __init__(self, root: tk.Tk):
         self.root = root
-        self.root.title("To-Do List (Tkinter)")
+        self.root.title("To-Do List")
         self.root.geometry("520x450")
 
         self.ger = GerenciadorDeTarefas()
